@@ -962,7 +962,7 @@ graph LR
 
 ## 🧑‍💻 Author
 
-Built by **Dhruv** as a solo project.
+Built by **Ankan** as a solo project.
 
 ---
 
